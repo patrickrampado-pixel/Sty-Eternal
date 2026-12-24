@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STY ETERNAL</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at center, #400606, #100000 55%, #000);
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  padding: 30px;
+}
+
+.fire {
+  font-size: 65px;
+  animation: glow 1.5s infinite alternate;
+}
+
+h1 {
+  font-size: clamp(42px, 10vw, 75px);
+  letter-spacing: 7px;
+  color: #ff2600;
+  text-shadow: 0 0 15px red, 0 0 40px #ff2600;
+  margin: 25px 0;
+}
+
+.subtitle {
+  letter-spacing: 5px;
+  color: #ffaaaa;
+  font-size: 13px;
+}
+
+.line {
+  height: 2px;
+  width: 180px;
+  background: linear-gradient(90deg, transparent, red, orange, red, transparent);
+  margin: 30px auto;
+}
+
+.description {
+  color: #d5baba;
+  line-height: 2;
+  margin-bottom: 35px;
+}
+
+.join {
+  display: inline-block;
+  padding: 18px 38px;
+  background: linear-gradient(135deg, #ff2600, #850000);
+  border: 1px solid #ff5b30;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 3px;
+  box-shadow: 0 0 25px #ff260080;
+  transition: .3s;
+}
+
+.join:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 40px red;
+}
+
+.footer {
+  margin-top: 55px;
+  color: #754747;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+@keyframes glow {
+  from { transform: scale(1); }
+  to { transform: scale(1.15); }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <div class="fire">🔥</div>
+
+  <h1>STY ETERNAL</h1>
+
+  <div class="subtitle">
+    ENTER THE ETERNAL REALM
+  </div>
+
+  <div class="line"></div>
+
+  <p class="description">
+    Welcome to Sty Eternal.<br>
+    A place beyond the ordinary.<br>
+    Become part of the legend.
+  </p>
+
+  <a class="join"
+     href="https://discord.gg/ZnX6R94Qf"
+     target="_blank"
+     rel="noopener noreferrer">
+     JOIN DISCORD ↗
+  </a>
+
+  <div class="footer">
+    © 2026 STY ETERNAL
+  </div>
+
+</div>
+</body>
+</html>
